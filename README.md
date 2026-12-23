@@ -1,5 +1,4 @@
-## Hi there 👋
-
+[![Spotify](https://kittinanx.com)](https://open.spotify.com/)
 <!--
 **rositarico/rositarico** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

@@ -1,4 +1,4 @@
-[![Spotify](https://kittinanx.com)](https://open.spotify.com/)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=leu01tcvmoidfwed7uytsvxw8&cover_image=true&theme=novatorem&show_offline=true&background_color=3a1823&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=false&bar_color=f075a0)](https://github.com/kittinan/spotify-github-profile)
 <!--
 **rositarico/rositarico** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
